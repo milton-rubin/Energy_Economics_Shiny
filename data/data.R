@@ -3,6 +3,8 @@ library(tidyverse)
 library(haven)
 library(plotly)
 library(dplyr)
+library(shiny)
+library(shinydashboard)
 
 setwd("Añade tu directorio de trabajo")
 energia_primaria <- read_excel("Statistical_Review_of_World_Energy_Data.xlsx", sheet = "Primary energy cons - EJ")
