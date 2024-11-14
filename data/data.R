@@ -6,7 +6,6 @@ library(dplyr)
 library(shiny)
 library(shinydashboard)
 
-setwd("Añade tu directorio de trabajo")
 energia_primaria <- read_excel("Statistical_Review_of_World_Energy_Data.xlsx", sheet = "Primary energy cons - EJ")
 energia_tipo <- read_excel("Statistical_Review_of_World_Energy_Data.xlsx", sheet = "PE Cons by fuel EJ")
 energia_capita <- read_excel("Statistical_Review_of_World_Energy_Data.xlsx", sheet = "PE cons per capita GJ")
