@@ -6,4 +6,4 @@ You can use for free this code to your bachelor or master courses.
 
 Enjoy the app!
 
-Link: 
+Link: https://milton-rubin.shinyapps.io/Milton_Rubin_Energy_Economics/
